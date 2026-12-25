@@ -1,0 +1,15 @@
+[workspace]
+name = "e340_radiation"
+# rttools has the ARTS radiative transfer model (pyarts)
+channels = ["conda-forge", "https://conda.anaconda.org/rttools"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+python = "3.14.*"
+pyarts = "2.6.*"
+numpy = "*"
+scipy = "*"
+matplotlib = "*"
+xarray = "*"
+jupyterlab = "*"
+jupytext = "*"
