@@ -1,0 +1,23 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  title: E340 longwave radiation
+  description: Longwave atmospheric spectra with ARTS
+  authors:
+  - name: Philip Austin
+  copyright: '2026'
+  license: BSD-3-Clause
+  github: https://github.com/phaustin/e340_radiation
+  exclude:
+  - _build
+  - '*.ipynb_checkpoints'
+  toc:
+  - file: index.md
+  - file: notebooks/arts_tropical_spectrum.ipynb   # paired with the .md; has the saved plots
+  - file: data/modtran/README.md
+
+site:
+  template: book-theme
+  options:
+    folders: true
+    logo_text: E340 longwave radiation
